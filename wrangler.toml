@@ -1,0 +1,15 @@
+name = "cfpages-poc-git"
+compatibility_date = "2024-01-01"
+
+[env.production]
+name = "cfpages-poc-git-production"
+
+[env.staging]
+name = "cfpages-poc-git-staging"
+
+# Build configuration
+pages_build_output_dir = "dist"
+
+[build]
+command = "npm run build"
+cwd = ""
